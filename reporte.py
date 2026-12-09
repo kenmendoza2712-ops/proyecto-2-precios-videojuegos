@@ -146,5 +146,9 @@ Compare **{len(diferencias)} de {len(ganadores)}** ganadores. El recuento fue de
 La comparacion cubre tres ediciones y una sola consulta de precios. CheapShark compara las tiendas de PC que tiene indexadas y expresa sus precios en USD. El pais, la fecha y el fin de una oferta pueden cambiar el precio disponible. Para estudiar como evolucionaron los precios harian falta varias consultas en fechas distintas.
 
 El README del proyecto documenta la procedencia de los datos. El [CSV combinado](juegos_precios.csv) contiene los datos que respaldan el informe.
+
+## Declaracion de uso de IA
+
+Prepare el informe final a partir de los resultados del proyecto y ejecute pruebas en Python para comprobar el funcionamiento del codigo. En la prueba con la captura guardada de CheapShark, el programa completo las cinco etapas y proceso 15 nominaciones. Con Codex trabaje la estructura del proyecto y recibi apoyo para implementar el pipeline y preparar un borrador del informe.
 """
     (carpeta / "informe.md").write_text(texto, encoding="utf-8", newline="\n")
