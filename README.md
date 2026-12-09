@@ -1,6 +1,6 @@
 # Proyecto 2 - Precios de videojuegos indie
 
-Proyecto individual de BIS08, Estructuras de Datos. El objetivo es comparar los precios de los 15 videojuegos nominados a Mejor Juego Independiente en The Game Awards de 2022 a 2024. Todos los precios se expresan en USD y corresponden a la fecha de la consulta.
+Proyecto de BIS08, Estructuras de Datos. El objetivo es comparar los precios de los 15 videojuegos nominados a Mejor Juego Independiente en The Game Awards de 2022 a 2024. Todos los precios se expresan en USD y corresponden a la fecha de la consulta.
 
 ## Como funciona
 
