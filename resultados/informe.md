@@ -1,6 +1,6 @@
 # Cuanto cuestan los juegos indie nominados a The Game Awards?
 
-- **Modalidad** Trabajo individual.
+- **Modalidad** Trabajo en pareja.
 - **Categoria** Mejor Juego Independiente, ediciones 2022-2024.
 - **Consulta de precios** 08/12/2026, 18:53:22 UTC-0600.
 - **Cobertura** 15 de 15 nominaciones con precio valido.
